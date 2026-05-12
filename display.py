@@ -176,6 +176,7 @@ class Display:
             4: "Good job! 👍",
             5: "So close! 😅",
             6: "Phew! Just barely made it! 😤",
+            7: "Lucky! That was the last one! 🍀",
         }
         msg = messages.get(attempts, "You won!")
 
@@ -237,7 +238,7 @@ class Display:
                 print("  Guess Distribution:")
 
             max_count = max(distribution.values()) if distribution.values() else 1
-            for attempt in range(1, 7):
+            for attempt in range(1, 8):
                 count = distribution.get(str(attempt), 0)
                 bar_len = int((count / max_count) * 15) if max_count > 0 else 0
                 bar = "█" * bar_len
